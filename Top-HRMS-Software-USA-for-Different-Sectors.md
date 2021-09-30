@@ -1,4 +1,6 @@
 Welcome to the Top List-of-10-Best-HRMS-Software-in-the-United-States wiki!
+
+![Best HR Software in the USA](https://technologycounter.com/tc-media/software-categories/categories-bottom-content/Technology-Trends-for-Best-HRMS-US.jpg)
 There are various HR software vendors in America with diverse features and services that your business can make the most out of. Businesses need to evaluate their needs, budget, and challenges to select the right technology for their business. Following are a few software deployment types, you can select the best one that adapts to your needs.
   
 
